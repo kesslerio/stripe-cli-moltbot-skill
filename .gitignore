@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local config
+.env
+.env.local
+*.local
+
+# Secrets
+*.pem
+*.key
+secrets/
+
+# Stripe logs
+stripe*.log
+
+# Test outputs
+coverage/
+.nyc_output/
+
+# Temp files
+*.tmp
+*.temp
