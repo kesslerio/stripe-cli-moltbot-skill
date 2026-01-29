@@ -34,7 +34,7 @@ stripe login
 
 ```bash
 cd ~/.clawdbot/skills/
-git clone https://github.com/mkessler/stripe-cli-skill.git stripe
+git clone https://github.com/mkessler/stripe-cli-moltbot-skill.git stripe
 ```
 
 ### Configure
@@ -69,7 +69,7 @@ See [SKILL.md](SKILL.md) for full documentation.
 ## File Structure
 
 ```
-stripe-cli-skill/
+stripe-cli-moltbot-skill/
 ├── SKILL.md                    # Full skill documentation
 ├── README.md                   # This file
 ├── LICENSE                     # MIT License
@@ -115,7 +115,7 @@ Create `config/shapescale-presets.json`:
 ## Publishing
 
 This skill is available on:
-- **GitHub**: https://github.com/mkessler/stripe-cli-skill
+- **GitHub**: https://github.com/mkessler/stripe-cli-moltbot-skill
 - **ClawdHub**: stripe-cli
 
 ## License

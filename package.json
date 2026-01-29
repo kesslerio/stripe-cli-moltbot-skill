@@ -1,5 +1,5 @@
 {
-  "name": "stripe-cli-skill",
+  "name": "stripe-cli-moltbot-skill",
   "version": "1.0.0",
   "description": "Stripe CLI wrapper for Clawdbot - payments, webhooks, subscriptions, and optional ShapeScale extensions",
   "main": "scripts/stripe.sh",

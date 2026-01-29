@@ -46,7 +46,7 @@ op read "op://Stripe/Secret Key" --vault Personal
 
 ```bash
 cd ~/.clawdbot/skills/
-git clone https://github.com/mkessler/stripe-cli-skill.git stripe
+git clone https://github.com/mkessler/stripe-cli-moltbot-skill.git stripe
 ```
 
 ## Usage
@@ -138,7 +138,7 @@ stripe/
 ## Publishing
 
 This skill is published to ClawdHub and available at:
-https://github.com/mkessler/stripe-cli-skill
+https://github.com/mkessler/stripe-cli-moltbot-skill
 
 ## License
 
