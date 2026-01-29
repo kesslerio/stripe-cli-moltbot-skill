@@ -45,9 +45,17 @@ case "$COMMAND" in
                     echo "Usage: stripe customer create <name> [email]"
                     exit 1
                 fi
-                CMD="stripe customers create --description \"$NAME\""
-                [ -n "$EMAIL" ] && CMD="$CMD --email \"$EMAIL\""
-                RESULT=$(eval "$CMD" 2>&1) && format_output "$RESULT" "success" || format_output "$RESULT" "error"
+                # Build command safely without eval
+                if [ -n "$EMAIL" ]; then
+                    RESULT=$(stripe customers create --description "$NAME" --email "$EMAIL" 2>&1)
+                else
+                    RESULT=$(stripe customers create --description "$NAME" 2>&1)
+                fi
+                if [ $? -eq 0 ]; then
+                    format_output "$RESULT" "success"
+                else
+                    format_output "$RESULT" "error"
+                fi
                 ;;
             "list")
                 LIMIT="${1:-10}"
