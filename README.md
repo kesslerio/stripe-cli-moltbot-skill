@@ -1,6 +1,6 @@
-# Stripe CLI for Clawdbot 🧾
+# Stripe CLI for Moltbot 🧾
 
-A universal Clawdbot skill wrapping Stripe CLI for payment processing, webhook testing, and API operations. Includes optional ShapeScale-specific extensions.
+A universal Moltbot skill wrapping Stripe CLI for payment processing, webhook testing, and API operations. Includes optional ShapeScale-specific extensions.
 
 [![ClawdHub](https://img.shields.io/badge/ClawdHub-stripe--cli-blue)](https://clawdhub.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -33,7 +33,7 @@ stripe login
 ### Install Skill
 
 ```bash
-cd ~/.clawdbot/skills/
+cd ~/.moltbot/skills/
 git clone https://github.com/mkessler/stripe-cli-moltbot-skill.git stripe
 ```
 
