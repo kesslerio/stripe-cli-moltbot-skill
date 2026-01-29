@@ -87,12 +87,16 @@ case "$COMMAND" in
                     echo "Usage: stripe payment create <amount_in_cents> [currency]"
                     exit 1
                 fi
-                RESULT=$(stripe payment-intents create --amount "$AMOUNT" --currency "$CURRENCY" 2>&1)
-                format_output "$RESULT" "success" || format_output "$RESULT" "error"
+                RESULT=$(stripe payment_intents create --amount "$AMOUNT" --currency "$CURRENCY" 2>&1)
+                if [ $? -eq 0 ]; then
+                    format_output "$RESULT" "success"
+                else
+                    format_output "$RESULT" "error"
+                fi
                 ;;
             "list")
                 LIMIT="${1:-10}"
-                stripe payment-intents list --limit "$LIMIT" 2>&1
+                stripe payment_intents list --limit "$LIMIT" 2>&1
                 ;;
             "get")
                 PAYMENT_ID="$1"
@@ -100,7 +104,7 @@ case "$COMMAND" in
                     echo "Usage: stripe payment get <payment_intent_id>"
                     exit 1
                 fi
-                stripe payment-intents retrieve "$PAYMENT_ID" 2>&1
+                stripe payment_intents retrieve "$PAYMENT_ID" 2>&1
                 ;;
             "refund")
                 PAYMENT_ID="$1"
