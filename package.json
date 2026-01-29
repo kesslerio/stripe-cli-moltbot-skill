@@ -1,7 +1,7 @@
 {
   "name": "stripe-cli-moltbot-skill",
   "version": "1.0.0",
-  "description": "Stripe CLI wrapper for Clawdbot - payments, webhooks, subscriptions, and optional ShapeScale extensions",
+  "description": "Stripe CLI wrapper for Moltbot - payments, webhooks, subscriptions, and optional ShapeScale extensions",
   "main": "scripts/stripe.sh",
   "author": "Martin Kessler",
   "license": "MIT",
@@ -11,7 +11,6 @@
     "stripe",
     "payments",
     "webhooks",
-    "clawsdbot",
     "moltbot",
     "billing",
     "subscription",
@@ -24,7 +23,7 @@
     "test": "echo \"No tests specified\" && exit 0",
     "lint": "bash scripts/stripe.sh help"
   },
-  "clawdbot": {
+  "moltbot": {
     "skill": {
       "name": "stripe-cli",
       "description": "Stripe CLI wrapper for payment processing, webhooks, and subscriptions with optional ShapeScale extensions"
