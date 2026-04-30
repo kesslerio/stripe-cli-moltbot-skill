@@ -1,7 +1,7 @@
 {
   "name": "stripe-cli-moltbot-skill",
   "version": "1.0.0",
-  "description": "Stripe CLI wrapper for Moltbot - payments, webhooks, subscriptions, and optional ShapeScale extensions",
+  "description": "Stripe CLI wrapper for OpenClaw - payments, webhooks, subscriptions, and optional ShapeScale extensions",
   "main": "scripts/stripe.sh",
   "author": "Martin Kessler",
   "license": "MIT",

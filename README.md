@@ -1,6 +1,6 @@
-# Stripe CLI for Moltbot 🧾
+# Stripe CLI for OpenClaw 🧾
 
-A universal Moltbot skill wrapping Stripe CLI for payment processing, webhook testing, and API operations. Includes optional ShapeScale-specific extensions.
+A universal OpenClaw skill wrapping Stripe CLI for payment processing, webhook testing, and API operations. Includes optional ShapeScale-specific extensions.
 
 [![ClawdHub](https://img.shields.io/badge/ClawdHub-stripe--cli-blue)](https://clawdhub.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -36,6 +36,8 @@ stripe login
 cd ~/.moltbot/skills/
 git clone https://github.com/mkessler/stripe-cli-moltbot-skill.git stripe
 ```
+
+The `~/.moltbot` path and `stripe-cli-moltbot-skill` repository slug are legacy compatibility names.
 
 ### Configure
 
