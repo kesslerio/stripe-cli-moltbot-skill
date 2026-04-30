@@ -1,6 +1,6 @@
 # Stripe CLI Skill 🧾
 
-A universal Moltbot skill wrapping Stripe CLI for payment processing, webhook testing, and API operations. Includes optional ShapeScale-specific extensions for clinic management.
+A universal OpenClaw skill wrapping Stripe CLI for payment processing, webhook testing, and API operations. Includes optional ShapeScale-specific extensions for clinic management.
 
 ## What It Does
 
@@ -48,6 +48,8 @@ op read "op://Stripe/Secret Key" --vault Personal
 cd ~/.moltbot/skills/
 git clone https://github.com/mkessler/stripe-cli-moltbot-skill.git stripe
 ```
+
+The `~/.moltbot` path and `stripe-cli-moltbot-skill` repository slug are legacy compatibility names.
 
 ## Usage
 
