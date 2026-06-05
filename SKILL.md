@@ -1,3 +1,13 @@
+---
+name: stripe-cli
+description: |
+  Generic Stripe CLI access for Stripe customer, subscription, invoice, payment, webhook, and API operations. Use the current workspace policy for write gates; in niemand-b2b, keep generic Stripe CLI use read-only unless a specific Stripe skill allows the write and the user confirms it.
+allowed-tools:
+  - Bash(stripe *)
+  - Bash(stripe-cli *)
+  - Bash(./scripts/stripe.sh *)
+---
+
 # Stripe CLI Skill 🧾
 
 A universal OpenClaw skill wrapping Stripe CLI for payment processing, webhook testing, and API operations. Includes optional ShapeScale-specific extensions for clinic management.

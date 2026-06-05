@@ -17,6 +17,7 @@ if [ -z "$STRIPE_SECRET_KEY" ]; then
 fi
 
 export STRIPE_SECRET_KEY
+export STRIPE_API_KEY="${STRIPE_API_KEY:-$STRIPE_SECRET_KEY}"
 
 COMMAND="$1"
 shift || true
